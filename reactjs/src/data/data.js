@@ -7,3 +7,7 @@ export const products = [
 ];
 
 export const categories = ["Điện thoại", "Máy tính bảng", "Laptop", "Phụ kiện", "Tai nghe"];
+
+export function formatPrice(value) {
+  return value.toLocaleString("vi-VN") + " đ";
+}
