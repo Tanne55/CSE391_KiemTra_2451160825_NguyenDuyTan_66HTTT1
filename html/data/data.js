@@ -5,5 +5,3 @@ const products = [
   { id: 4, name: "Máy tính xách tay MacBook Air M3", category: "Laptop", price: 31990000, inStock: true },
   { id: 5, name: "Tai nghe Sony WH-1000XM5", category: "Tai nghe", price: 7990000, inStock: true },
 ];
-
-const categories = ["Điện thoại", "Máy tính bảng", "Laptop", "Phụ kiện", "Tai nghe"];
