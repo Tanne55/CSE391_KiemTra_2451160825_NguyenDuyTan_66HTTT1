@@ -43,8 +43,12 @@
                             <!-- Danh mục -->
                             <div class="mb-3">
                                 <label for="category" class="form-label fw-semibold">Danh mục</label>
-                                <select class="form-select" id="category" name="category">
-                                    <option value="">-- Chọn danh mục --</option>
+                                <select class="form-select" id="category" name="category" onselect="0">
+                                    <option value="0">-- Chọn danh mục --</option>
+                                    <option value="">Điện Thoại</option>
+                                    <option value="">LapTop</option>
+                                    <option value="">Phụ kiện</option>
+                                    <option value="">Tai nghe</option>
                                 </select>
                             </div>
 
@@ -65,11 +69,11 @@
                             </div>
 
                             <!-- Nút hành động -->
-                            <div class="d-flex gap-2">
-                                <button type="submit" class="btn btn-primary flex-grow-1">
+                            <div class="d-flex row gap-1">
+                                <button type="submit" class="btn btn-primary col-7 " style="height: max-content;">
                                     Thêm sản phẩm
                                 </button>
-                                <button type="reset" class="btn btn-outline-secondary">
+                                <button type="reset" class="btn btn-outline-secondary col-4" style="height: max-content;">
                                     Làm mới form
                                 </button>
                             </div>
@@ -103,36 +107,36 @@
                                         <td>1</td>
                                         <td>Điện thoại iPhone 15</td>
                                         <td>Điện thoại</td>
-                                        <td>24990000</td>
-                                        <td>Còn hàng</td>
+                                        <td>24.990.000đ</td>
+                                        <td><span class="badge-status badge-status--in">Còn hàng</span></td>
                                     </tr>
                                     <tr>
                                         <td>2</td>
                                         <td>Máy tính bảng Samsung Galaxy Tab S9</td>
                                         <td>Máy tính bảng</td>
-                                        <td>18500000</td>
-                                        <td>Còn hàng</td>
+                                        <td>18.500.000đ</td>
+                                        <td><span class="badge-status badge-status--in">Còn hàng</span></td>
                                     </tr>
                                     <tr>
                                         <td>3</td>
                                         <td>Chuột Logitech MX Master 3S</td>
                                         <td>Phụ kiện</td>
-                                        <td>2490000</td>
-                                        <td>Hết hàng</td>
+                                        <td>2.490.000đ</td>
+                                        <td><span class="badge-status badge-status--out">Hết hàng</span></td>
                                     </tr>
                                     <tr>
                                         <td>4</td>
                                         <td>Máy tính xách tay MacBook Air M3</td>
                                         <td>Laptop</td>
-                                        <td>31990000</td>
-                                        <td>Còn hàng</td>
+                                        <td>31.990.000đ</td>
+                                        <td><span class="badge-status badge-status--in">Còn hàng</span></td>
                                     </tr>
                                     <tr>
                                         <td>5</td>
                                         <td>Tai nghe Sony WH-1000XM5</td>
                                         <td>Tai nghe</td>
-                                        <td>7990000</td>
-                                        <td>Còn hàng</td>
+                                        <td>7.990.000đ</td>
+                                        <td><span class="badge-status badge-status--in">Còn hàng</span></td>
                                     </tr>
                                 </tbody>
                             </table>
