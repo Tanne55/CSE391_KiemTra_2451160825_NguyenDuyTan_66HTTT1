@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- ===== Header ===== -->
+    <header class="app-header">
+        <div class="container">
+            <h1 class="app-header__title">Quản lý danh sách sản phẩm</h1>
+            <p class="app-header__subtitle">
+                Giao diện nhập liệu và hiển thị danh sách sản phẩm một cách trực quan, rõ ràng.
+            </p>
+        </div>
+    </header>
+
+    <!-- ===== Nội dung chính ===== -->
+    <main class="container my-4">
+        <div class="row g-4">
+            <!-- ===== Cột trái: Form thêm sản phẩm ===== -->
+            <div class="col-lg-4">
+                <section class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h2 class="h5 fw-bold mb-1">Thêm sản phẩm mới</h2>
+                        <p class="text-muted small mb-4">
+                            Nhập đầy đủ thông tin để thêm sản phẩm vào danh sách.
+                        </p>
+
+                        <form id="product-form" novalidate>
+                            <!-- Tên sản phẩm -->
+                            <div class="mb-3">
+                                <label for="name" class="form-label fw-semibold">Tên sản phẩm</label>
+                                <input type="text" class="form-control" id="name" name="name"
+                                    placeholder="Nhập tên sản phẩm" />
+                            </div>
+
+                            <!-- Danh mục -->
+                            <div class="mb-3">
+                                <label for="category" class="form-label fw-semibold">Danh mục</label>
+                                <select class="form-select" id="category" name="category">
+                                    <option value="">-- Chọn danh mục --</option>
+                                </select>
+                            </div>
+
+                            <!-- Giá -->
+                            <div class="mb-3">
+                                <label for="price" class="form-label fw-semibold">Giá</label>
+                                <input type="number" class="form-control" id="price" name="price" placeholder="Nhập giá"
+                                    min="0" />
+                            </div>
+
+                            <!-- Trạng thái còn hàng -->
+                            <div class="mb-4">
+                                <label for="status" class="form-label fw-semibold">Trạng thái còn hàng</label>
+                                <select class="form-select" id="status" name="status">
+                                    <option value="true">Còn hàng</option>
+                                    <option value="false">Hết hàng</option>
+                                </select>
+                            </div>
+
+                            <!-- Nút hành động -->
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-primary flex-grow-1">
+                                    Thêm sản phẩm
+                                </button>
+                                <button type="reset" class="btn btn-outline-secondary">
+                                    Làm mới form
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ===== Cột phải: Bảng danh sách sản phẩm ===== -->
+            <div class="col-lg-8">
+                <section class="card shadow-sm h-100">
+                    <div class="card-body">
+                        <h2 class="h5 fw-bold mb-1">Danh sách sản phẩm</h2>
+                        <p class="text-muted small mb-4">
+                            Danh sách sản phẩm mẫu được hiển thị từ dữ liệu hệ thống.
+                        </p>
+
+                        <div class="table-responsive">
+                            <table class="table align-middle product-table">
+                                <thead>
+                                    <tr class="text-uppercase small text-muted">
+                                        <th scope="col">STT</th>
+                                        <th scope="col">Tên sản phẩm</th>
+                                        <th scope="col">Danh mục</th>
+                                        <th scope="col">Giá</th>
+                                        <th scope="col">Trạng thái</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="product-table-body">
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Điện thoại iPhone 15</td>
+                                        <td>Điện thoại</td>
+                                        <td>24990000</td>
+                                        <td>Còn hàng</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>Máy tính bảng Samsung Galaxy Tab S9</td>
+                                        <td>Máy tính bảng</td>
+                                        <td>18500000</td>
+                                        <td>Còn hàng</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>Chuột Logitech MX Master 3S</td>
+                                        <td>Phụ kiện</td>
+                                        <td>2490000</td>
+                                        <td>Hết hàng</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>Máy tính xách tay MacBook Air M3</td>
+                                        <td>Laptop</td>
+                                        <td>31990000</td>
+                                        <td>Còn hàng</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td>Tai nghe Sony WH-1000XM5</td>
+                                        <td>Tai nghe</td>
+                                        <td>7990000</td>
+                                        <td>Còn hàng</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="../bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
